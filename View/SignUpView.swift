@@ -1,9 +1,4 @@
-//
-//  SignUpView.swift
-//  DoraApplication
-//
-//  Created by Gopal Kumar on 16/03/26.
-//
+
 
 
 import SwiftUI

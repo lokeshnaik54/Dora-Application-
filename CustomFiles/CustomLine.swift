@@ -1,9 +1,3 @@
-//
-//  CustomLine.swift
-//  DoraApplication
-//
-//  Created by Gopal Kumar on 13/03/26.
-//
 
 import SwiftUI
 

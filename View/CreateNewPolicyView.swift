@@ -1,9 +1,4 @@
-//
-//  CreateNewPolicyView.swift
-//  DoraApplication
-//
-//  Created by Gopal Kumar on 02/04/26.
-//
+
 
 import SwiftUI
 

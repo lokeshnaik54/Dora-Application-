@@ -1,8 +1,3 @@
-//  DoraApplicationApp.swift
-//  DoraApplication
-//
-//  Created by Gopal Kumar on 12/03/26.
-//
 
 
 import SwiftUI

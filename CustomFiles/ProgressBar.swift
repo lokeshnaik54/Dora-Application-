@@ -1,9 +1,3 @@
-//
-//  ProgressBar.swift
-//  DoraApplication
-//
-//  Created by Gopal Kumar on 17/03/26.
-//
 
 import SwiftUI
 

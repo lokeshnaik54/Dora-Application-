@@ -1,12 +1,7 @@
-//
-//  SignUpModel.swift
-//  TLCSnap Dummy
-//
-//  Created by Gopal Kumar on 03/02/26.
-//
+
 
 import Foundation
-//import ObjectMapper
+
 
 class SignUpModel : Codable {
     
@@ -32,32 +27,3 @@ class SignUpModel : Codable {
     
     init() {}
 }
-//    required init(map:Map) {
-//
-//    }
-
-//    func mapping(map:Map) {
-//        status <- map["Status"]
-//        statusCode <- map["StatusCode"]
-//        message <- map["message"]
-//        dataMessage <- map["Data"]
-//        messageDetail <- map["MessageDetail"]
-//        statuscode <- map["Statuscode"]
-//        statusMessage <- map["StatusMessage"]
-//        id <- map["Id"]
-//        userName <- map["UserName"]
-//        roleId <- map["RoleId"]
-//        createdBy <- map["CreatedBy"]
-//        resMessage <- map["Message"]
-//        emailId <- map["EmailId"]
-//        phoneNumber <- map["PhoneNumber"]
-//        contactId <- map["ContactId"]
-//        errorMessage <- map["ErrorMessage"]
-//        renewalPaymentUpdatedStatus <- map["Status"]
-//        twilioVerification <- map["TwilioVerification"]
-//        regTwilioVerification <- map["Twiliio"]
-//    }
-//}
-
-
-
