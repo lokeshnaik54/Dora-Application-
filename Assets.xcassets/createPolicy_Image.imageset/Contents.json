@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "pngtree-d-isolated-render-of-an-add-document-icon-featuring-a-sleek-png-image_20786623.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "pngtree-d-isolated-render-of-an-add-document-icon-featuring-a-sleek-png-image_20786623 1.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "pngtree-d-isolated-render-of-an-add-document-icon-featuring-a-sleek-png-image_20786623 2.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
