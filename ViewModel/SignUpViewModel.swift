@@ -3,6 +3,7 @@ import Alamofire
 
 
 @MainActor
+
 class SignUpViewModel: ObservableObject {
     @Published var signUp = SignUpModel()
     @Published var errorMessage: String?

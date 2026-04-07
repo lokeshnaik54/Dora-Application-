@@ -14,6 +14,7 @@ struct DoraApplicationApp: App {
             }
         }
     }
+}
     
     struct RootView: View {
         
@@ -29,6 +30,5 @@ struct DoraApplicationApp: App {
             }
         }
     }
-}
 
 

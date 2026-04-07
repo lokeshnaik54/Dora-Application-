@@ -140,7 +140,7 @@ struct SignUpView: View {
     }
     
     func handleSignupLogic() {
-        if validate(){
+        if validate() {
             Task {
                 await signUpviewModel.signUp(
                     userName: userName,
@@ -149,14 +149,16 @@ struct SignUpView: View {
                     phoneNumber: phoneNumber,
                     checkBox: checkBox
                 )
-                if signUpviewModel.signUp.Status == "success" {
+                if signUpviewModel.signUp.Status?.lowercased() == "success" {
                     appState.login()
                 } else {
-                    errorMessage = signUpviewModel.signUp.ErrorMessage ?? "SignUp Failed"
-                    showAlert = true
+                    errorMessage = signUpviewModel.signUp.message ??
+                                   signUpviewModel.signUp.ErrorMessage ??
+                                   signUpviewModel.signUp.Message ??
+                                   "SignUp Failed"
                     
+                    showAlert = true
                 }
-                
             }
         }
     }
